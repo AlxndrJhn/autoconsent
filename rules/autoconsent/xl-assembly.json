@@ -1,0 +1,32 @@
+{
+    "name": "xl-assembly",
+    "runContext": {
+        "urlPattern": "^https://(www\\.)?xl-assembly\\.com/"
+    },
+    "prehideSelectors": ["#consent-banner[data-consent-state=\"pending\"]"],
+    "detectCmp": [
+        {
+            "exists": "#consent-banner #consent-reject"
+        }
+    ],
+    "detectPopup": [
+        {
+            "exists": "#consent-banner[data-consent-state=\"pending\"]"
+        }
+    ],
+    "optIn": [
+        {
+            "click": "#consent-banner #consent-accept"
+        }
+    ],
+    "optOut": [
+        {
+            "click": "#consent-banner #consent-reject"
+        }
+    ],
+    "test": [
+        {
+            "exists": "#consent-banner[data-consent-state=\"denied\"]"
+        }
+    ]
+}

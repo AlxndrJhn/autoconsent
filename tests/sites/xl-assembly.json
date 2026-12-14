@@ -1,0 +1,8 @@
+{
+    "cmp": "xl-assembly",
+    "tests": [
+        {
+            "sites": ["https://xl-assembly.com/", "https://xl-assembly.com/de/"]
+        }
+    ]
+}
